@@ -1,2 +1,4 @@
 Django==6.0.2
 pymongo==4.16.0
+mongoengine==0.29.1
+django-cors-headers==4.6.0
